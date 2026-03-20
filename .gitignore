@@ -1,0 +1,5 @@
+# macOS
+.DS_Store
+
+# Backup files (e.g. from sed -i.bak)
+*.bak
