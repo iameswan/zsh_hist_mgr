@@ -16,6 +16,14 @@ A ZSH history manager that extends beyond the default `~/.zsh_history` limit. Ad
 ### Option 1: One-command install (recommended)
 
 ```bash
+curl -fsSL https://cdn.jsdelivr.net/gh/iameswan/zsh_hist_mgr@main/install.sh | bash
+```
+
+The installer loads `zsh_hist_mgr.sh` from the same CDN first; if that fails, it falls back to `raw.githubusercontent.com`. Some networks block the `*.githubusercontent.com` host used by `raw.githubusercontent.com` and `raw.github.com` (they redirect there)—the jsDelivr URL avoids that.
+
+Alternate one-liner (GitHub raw, when your DNS allows it):
+
+```bash
 curl -fsSL https://raw.githubusercontent.com/iameswan/zsh_hist_mgr/main/install.sh | bash
 ```
 
